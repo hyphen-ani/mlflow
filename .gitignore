@@ -1,0 +1,20 @@
+data/wine_sample.csv
+mlflow.db
+
+# Environment variables
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# DVC
+.dvc/
+.dvc.lock
+.dvcignore
+
+# Python cache
+__pycache__/
+*.pyc
